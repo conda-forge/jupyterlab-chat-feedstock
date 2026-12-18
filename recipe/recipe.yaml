@@ -1,5 +1,5 @@
 context:
-  version: "0.26.2"
+  version: "0.26.3"
 
 package:
   name: jupyterlab-chat
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/j/jupyterlab-chat/jupyterlab_chat-${{ version }}.tar.gz
-    sha256: 1302567b6bdbc1c7ec49b8b12a1be0300a88705ff0a8d8e8b71b14cb8db8808f
+    sha256: cd177eb4b4f21db3c29e0c9105ae61de516f79de49ec5244599b406eafc8aefd
 
 build:
   script: ${{ PYTHON }} -m pip install .  --no-deps -vv --no-build-isolation --ignore-installed --no-index
